@@ -1,0 +1,30 @@
+# Dune build output
+_build/
+*.install
+
+# Local opam switch
+_opam/
+
+# OCaml compiler artifacts
+*.annot
+*.byte
+*.cma
+*.cmi
+*.cmo
+*.cmx
+*.cmxa
+*.cmxs
+*.native
+*.o
+*.a
+
+# Generated editor/tooling files
+.merlin
+
+# Test coverage / profiling
+_coverage/
+*.coverage
+bisect*.coverage
+
+# Project-local data
+jobs.txt
